@@ -1,0 +1,1 @@
+We are using the Vite REACT framework, and fleshing out our user story diagram's UI using routing to several pages navigated through the use of buttons.
