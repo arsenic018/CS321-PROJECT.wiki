@@ -1,0 +1,3 @@
+The biggest challenge that we are facing is the fact that our group is in general not familiar with front-end development. Thankfully REACT is really straightforward to use and comes with a suite of very robust web development features that made our implementation of our user story not as daunting as it could have been.
+
+	Additionally we had a problem with keeping the workload even. With a project like this, it gets tougher to keep track of the work that everyone is doing at any given time, and with the threat of GIT merge conflicts looming over our heads we really wanted to ensure that we were meeting and communicating effectively on what was required of each person.  
