@@ -16,4 +16,4 @@ This diagram breaks down the game logic and how it connects to the frontend disp
 
 Creator: Joseph Jung
 
-Verified by:LeBron James
+Verified by:Gurdeep Singh
