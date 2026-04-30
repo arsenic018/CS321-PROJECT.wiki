@@ -1,3 +1,3 @@
-For this app, the software we reused was the UI buttons and textboxes.
+For this app, the software we reused was the UI buttons and textboxes. This software reuse was helpful as it created a consistent interface for users as they keep on using our app to become familiar and know what parts of the UI are a button and what is a text field. Additionally, it helps reduce the workload on us as developers as we can just reuse the same code and not have to rewrite it from scratch.
 
 We greatly appreciate _W3Schools_ and _geeksforgeeks_ for their comprehensive tutorials of the React framework
