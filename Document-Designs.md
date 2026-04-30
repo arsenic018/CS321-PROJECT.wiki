@@ -10,7 +10,7 @@ Verified by: Joseph Jung
 
 ## Model View Controller Diagram for Game Logic:
 
-<img width="1229" height="1204" alt="image" src="https://github.com/user-attachments/assets/d91ca49a-c942-467a-b72a-92de8c0c838e" />
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/d91ca49a-c942-467a-b72a-92de8c0c838e" />
 
 This diagram breaks down the game logic and how it connects to the frontend display. The model represents the game state, which keeps track of the necessary variables such as score, health, and the questions falling while the game is running. The View represents the game's user interface. The controller communicates between the model and view and handles the underlying game logic loop. 
 
@@ -20,7 +20,7 @@ Verified by:Gurdeep Singh
 
 ## Sequence Diagram #2:
 
-<img width="2865" height="2543" alt="image" src="https://github.com/user-attachments/assets/57cb4814-4a0f-4933-bbfa-4b1954c50e3f" />
+<img width="1200" height="1000" alt="image" src="https://github.com/user-attachments/assets/57cb4814-4a0f-4933-bbfa-4b1954c50e3f" />
 
 This sequence diagrams goes over the overarching layers as well interactions with the player. You will see in this sequence diagram how our different layers (Player - UI - Backend - Database) communicate. 
 
