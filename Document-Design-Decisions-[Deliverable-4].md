@@ -42,7 +42,9 @@ Creator: Aryan Patel
 
 Verified by: Gurdeep Singh
 
-<img width="1843" height="1152" alt="Hotwars Layer Diagram" src="https://github.com/user-attachments/assets/98e060a1-70fa-4ecd-8f1a-fd57bf76fea7" />
+
+<img width="1843" height="1152" alt="Backend Diagram" src="https://github.com/user-attachments/assets/61069248-2190-407e-80d5-3853223c2da9" />
+
 
 
 Creator: Aryan Patel
