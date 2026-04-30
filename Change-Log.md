@@ -1,1 +1,3 @@
 The changes we made to our app for this last deliverable were just additions to the existing code (After our first sprint, we finished most of the UI we needed). For this last sprint, we committed to having a functional game by the end of the sprint. You can see how we split up the work in the "Contributions for Final Deliverable" page. We decided to 'save' the future features like create a set and multiplayer for a future sprint to be done after the course is over.
+
+We confirmed this with plan with our GTA.
