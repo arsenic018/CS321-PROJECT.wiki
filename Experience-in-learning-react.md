@@ -1,1 +1,1 @@
-I had a hard time learning react. I reviewed code and looked through sources like wschool and geeks for geeks and got decent information from it.
+I had a hard time learning react. I reviewed code and looked through sources like wschool and geeks for geeks and got decent information from it. -Ethan
