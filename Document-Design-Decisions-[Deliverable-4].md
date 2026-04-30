@@ -27,3 +27,17 @@ This sequence diagrams goes over the overarching layers as well interactions wit
 Creator: Joseph Jung
 
 Verified by: Satjeev Radhakrishnan
+
+<img width="1843" height="1152" alt="Hotwars Layer Diagram" src="https://github.com/user-attachments/assets/f86e4216-567f-4a0b-bbf4-f757b2a2d68c" />
+Creator: Aryan Patel
+Verified by: Joseph Jung
+
+<img width="1843" height="1152" alt="UI Layer Diagram" src="https://github.com/user-attachments/assets/64946531-6fb2-418a-a9e1-d191626aa803" />
+Creator: Aryan Patel
+Verified by: Gurdeep Singh
+
+<img width="1843" height="1152" alt="Hotwars Layer Diagram" src="https://github.com/user-attachments/assets/98e060a1-70fa-4ecd-8f1a-fd57bf76fea7" />
+Creator: Aryan Patel
+Verified by: Joseph Jung
+
+
